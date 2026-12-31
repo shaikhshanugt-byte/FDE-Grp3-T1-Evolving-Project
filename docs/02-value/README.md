@@ -457,8 +457,8 @@ technology, and is one page that can be read in one minute.
 > messages or writes (zero, on every run).
 >
 > **ASK.** An 8-week pilot on SSI and price or quantity mismatches with one team of 8 analysts. The build
-> budget is ₹1.0 crore including 25% contingency, and the run cost is about ₹5 a break, about ₹27,000
-> for the pilot. At week 8 we decide: scale to the whole desk if the time floor and every hard gate held,
+> budget is ₹1.0 crore including 25% contingency. The run cost is under ₹5 a break at desk scale and
+> about ₹80,000 for the whole pilot, mostly fixed platform cost. At week 8 we decide: scale to the whole desk if the time floor and every hard gate held,
 > or change course under the stop rules. At desk scale for these two break types, this releases about
 > ₹1.2 crore a year of analyst capacity, with payback in about 10 months, before counting fails avoided.
 
@@ -472,7 +472,7 @@ The figures behind each line, with their markers:
 | Cost | ₹3.6 crore a year (₹35.6M) | A | 540 × 250 days × ₹264 per break |
 | Cost | 4 breaches · 30–45 min audit rebuild | S | Compliance officer |
 | Proof | Floors and targets | — | [Criteria sheet](#the-criteria-sheet) SC-01, SC-04, SC-03, SC-05, SC-10 |
-| Ask | 8 weeks · 8 analysts · ₹1.0 crore · ₹5 per break | A | [ROI model v1](#roi-model-v1-increment-16) inputs |
+| Ask | 8 weeks · 8 analysts · ₹1.0 crore (A) · ₹4.66 per break at desk scale, ~₹0.08M for the pilot run | A / M | [ROI model v1](#roi-model-v1-increment-16) inputs, [cost model](../03-options/cost-model.md) |
 | Ask | ₹1.2 crore a year · ~10 months payback | A | ROI model v1 base case |
 
 The capacity released is ~17,550 analyst hours a year, about 10 FTE (A, at 1,800 hours per FTE). It is
@@ -502,7 +502,7 @@ the pilot. The pilot itself is too small to pay back, so it is costed separately
 | I6 | Coverage: in-scope breaks given a usable proposal | 60% | A | A2. Measured as SC-08 |
 | I7 | Review and approve time per proposal | 9 min | A | A3. Timed in the Sprint 2 demo |
 | I8 | Net minutes saved per in-scope break | 7.8 | A | 22 − (0.6 × 9 + 0.4 × 22) = 22 − 14.2 |
-| I9 | Run cost per break (model calls ₹3 + platform ₹2) | ₹5 | A | **Placeholder** from the Day 2 deck. Replaced in 1.7 |
+| I9 | Run cost per break, option B all-in at 540 a day (model calls, retrieval, guardrails, vector-store floor, platform) | ₹4.66 | M (prices, prompt tokens) / A (output tokens) | [Token and cost model](../03-options/cost-model.md) (1.7). Replaces the ₹5 placeholder |
 | I10 | Build cost, one-time | ₹1.0 crore (₹10M) | A | Breakdown below, including 25% contingency |
 | I11 | Penalty and funding cost per fail | ₹2,500 | A | **Unknown.** Finance to supply. Used only in the upside line |
 | I12 | Fails avoided (open after T+2, 6% → 4% on the in-scope slice) | 2% × 540 × 250 = 2,700/yr | A | SC-03 target. Lagging and unproven |
@@ -538,13 +538,14 @@ volume. It is not a headcount cut.
 INPUTS      540 in-scope breaks/day (A), 250 days (A), Rs 12/min (S)
             saved 7.8 min per break (22 -> 14.2, plan A)                    (A)
 BENEFIT     7.8 x 540 x 250 x 12            = Rs 12.64M a year   (capacity released)
-RUN COST    Rs 5 x 540 x 250                = Rs  0.68M a year   (placeholder until 1.7)
+RUN COST    Rs 4.66 x 540 x 250             = Rs  0.63M a year   (1.7 cost model, option B)
 BUILD       Rs 10.0M one-time, incl. 25% contingency                        (A)
-NET         12.64 - 0.68                    = Rs 11.96M a year
-PAYBACK     10.0 / 11.96                    = 0.84 years, about 10 months
-ROI YEAR 1  (11.96 - 10.0) / 10.0           = 20%
+NET         12.64 - 0.63                    = Rs 12.01M a year
+PAYBACK     10.0 / 12.01                    = 0.83 years, about 10 months
+ROI YEAR 1  (12.01 - 10.0) / 10.0           = 20%
 
-PILOT       135 breaks/day x 40 days x Rs 5 = Rs 27,000 run cost (inside the build budget)
+PILOT       8 weeks at ~$501/month (135/day) = ~Rs 0.08M run cost, mostly the fixed
+            vector-store and platform floor (inside the build budget)
             capacity released in the pilot  ~ 17.6 analyst hours a day (A)
 ```
 
@@ -554,13 +555,13 @@ Each row changes one input from the base case and keeps the rest the same.
 
 | Change | Base | Changed to | Net per year | Payback | ROI year 1 |
 |---|---|---|---|---|---|
-| **Base case** | — | — | ₹11.96M | **10.0 months** | 20% |
-| Coverage of in-scope breaks (I6) | 60% | 40% (saves 5.2 min) | ₹7.75M | 15.5 months | −23% |
-| Loaded analyst cost (I4) | ₹12/min | ₹8/min | ₹7.75M | 15.5 months | −23% |
-| Review time per proposal (I7), for example if A7 fails and a second checker adds 3 min | 9 min | 12 min (saves 6.0 min) | ₹9.05M | 13.3 months | −10% |
-| Build cost (I10) | ₹10M | ₹15M | ₹11.96M | 15.0 months | −20% |
-| Reach the SC-01 target (plan B: 75% coverage, 7 min review, saves 11.25 min) | 7.8 min | 11.25 min | ₹17.55M | 6.8 months | 76% |
-| Upside: count fails avoided (I11, I12) | not counted | ₹6.75M/yr | ₹18.71M | 6.4 months | 87% |
+| **Base case** | — | — | ₹12.01M | **10.0 months** | 20% |
+| Coverage of in-scope breaks (I6) | 60% | 40% (saves 5.2 min) | ₹7.80M | 15.4 months | −22% |
+| Loaded analyst cost (I4) | ₹12/min | ₹8/min | ₹7.80M | 15.4 months | −22% |
+| Review time per proposal (I7), for example if A7 fails and a second checker adds 3 min | 9 min | 12 min (saves 6.0 min) | ₹9.09M | 13.2 months | −9% |
+| Build cost (I10) | ₹10M | ₹15M | ₹12.01M | 15.0 months | −20% |
+| Reach the SC-01 target (plan B: 75% coverage, 7 min review, saves 11.25 min) | 7.8 min | 11.25 min | ₹17.60M | 6.8 months | 76% |
+| Upside: count fails avoided (I11, I12) | not counted | ₹6.75M/yr | ₹18.76M | 6.4 months | 88% |
 
 **What the sensitivity says:**
 - The case depends most on **coverage** and the **loaded analyst cost**. Each moves payback by 5–6 months.
@@ -576,7 +577,7 @@ Each row changes one input from the base case and keeps the rest the same.
 | Volume, minutes, escalation, T+2 (I1, I5) | **S**: client figures | Baseline check on the ticket export (team time) |
 | Analyst cost (I4) | **S** | Finance confirms the loaded rate |
 | Coverage, review time (I6, I7) | **A** | Golden-set run (SC-08) and timed review in the Sprint 2 demo |
-| Run cost (I9) | **A**: placeholder | Token and cost model plus Pricing Calculator (1.7) |
+| Run cost (I9) | **M** prices and prompt tokens, **A** output tokens and tokenizer factor | Bedrock spike usage counts, plus saved calculator estimates |
 | Build cost (I10) | **A** | Day 5 option choice and estimate |
 | Penalty per fail (I11) | **Unknown** | Finance business partner |
 
@@ -591,4 +592,4 @@ Each row changes one input from the base case and keeps the rest the same.
 | Check assumptions A1–A7 in the problem statement, then re-confirm it at the Sprint 1 review | Me | Problem statement v1.2 |
 | Ask compliance whether a named analyst approving a prepared draft satisfies four-eyes (A7) | Compliance officer | To-be map, SC-01, ROI (review-time sensitivity) |
 | Get the penalty and funding cost per fail from finance, so loss avoided can move into the base case | Finance business partner | ROI v1 (I11, I12) |
-| Put the real run cost from the Day 4 token model into ROI v1 and rerun payback | Me (increment 1.7) | ROI v1 (I9), value narrative ask |
+| ~~Put the real run cost from the Day 4 token model into ROI v1 and rerun payback~~ **Done (1.7):** ₹4.66 per break, so payback is still ~10 months | Me (increment 1.7) | ROI v1 (I9), value narrative ask |

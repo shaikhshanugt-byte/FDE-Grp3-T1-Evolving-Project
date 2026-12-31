@@ -4,9 +4,13 @@
 > [discovery interview notes](../01-discovery/README.md).
 
 **What this folder holds:**
-1. [Break types on the solution spectrum](#day-4-try-it-1-place-the-six-break-types): Day 4, Try it 1. Feeds increment 1.8.
+1. [Solution spectrum scan](solution-spectrum-scan.md): the Solution Architect deliverable. It covers every rung, every component (build or buy), and the agent test. Feeds increment 1.8.
+2. [Break types on the solution spectrum](#day-4-try-it-1-place-the-six-break-types): Day 4, Try it 1.
+3. [Options trade-off matrix](options-matrix.md) (1.8): locked weights, 15 scored cells with evidence, weighted totals, 7 weight sets and the floor screen.
+4. [Spike log](spike-log.md): keyword-rule baseline run on 10 and on 300 tickets. The Bedrock classify run is ready.
+5. [Recommendation](recommendation.md): **option B, the deterministic workflow with named-analyst approval**, and when we would choose differently.
 
-Still to come: the token and cost model (1.7, `cost-model.md`) and the options trade-off matrix (1.8, Day 5).
+6. [Token and cost model](cost-model.md) (1.7): real AWS list prices, measured prompt tokens, three options costed, sensitivity, and the Pricing Calculator entry sheet. Rerun with `backend/scripts/cost_model.py`.
 
 ---
 
