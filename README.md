@@ -8,8 +8,8 @@ The full brief is in [`docs/Evolving_Project_Settlement_Desk_Copilot.pdf`](docs/
 | Member | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
 |---|---|---|---|---|
 | M1 – _name_ | Client Lead | Trust and Eval | Platform | Builder |
-| M2 – _name_ | Architect | Client Lead | Trust and Eval | Platform |
-| M3 – _name_ | Builder | Architect | Client Lead | Trust and Eval |
+| M2 – ashishgoyal12 | Architect | Client Lead | Trust and Eval | Platform |
+| M3 – Shahnawaz | Builder | Architect | Client Lead | Trust and Eval |
 | M4 – _name_ | Platform | Builder | Architect | Client Lead |
 | M5 – _name_ | Trust and Eval | Platform | Builder | Architect |
 
