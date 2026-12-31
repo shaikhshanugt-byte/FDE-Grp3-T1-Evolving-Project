@@ -1,0 +1,151 @@
+counterparty_id,counterparty_name,counterparty_type,lei,country,currency,asset_classes,place_of_settlement,custodian_name,custodian_bic,account_number,effective_from,last_verified_on,status,classification
+CP-0001,Moorgate Capital,hedge_fund,6320004J575U0OKGNL44,JP,JPY,equity|bond|etf,JASDEC,Fujisan Trust Bank,FJTBJP30XXX,279951213178,2023-04-16,2026-05-16,active,CONFIDENTIAL
+CP-0002,Ironbark Pension Trust,pension_fund,816800E7YKLKUTOC3H24,IN,INR,equity|bond|etf,NSDL,Sahyadri Custody,SHYCIN30XXX,416433265313,2021-01-10,2026-12-07,active,CONFIDENTIAL
+CP-0003,Aldgate Securities,broker_dealer,4198001QPR5FZ4O6JB59,HK,HKD,equity|bond|etf,CCASS,Kowloon Harbour Custody,KHCBHK20XXX,777605757905,2021-05-22,2026-04-29,active,CONFIDENTIAL
+CP-0004,Ironbark Advisors,asset_manager,453500SRFCHSSUWU1659,IN,INR,equity,NSDL,Sahyadri Custody,SHYCIN30XXX,940043163763,2021-02-11,2025-11-23,active,CONFIDENTIAL
+CP-0005,Silverline Fund Services,asset_manager,612100PBMZ30BMX6OH55,DE,EUR,equity|bond|etf,Clearstream,Albrecht Verwahrbank,ALVBDE50XXX,714842678262,2020-06-03,2026-08-15,active,CONFIDENTIAL
+CP-0006,Halcyon Wealth,asset_manager,155400CG52ZDSZKEWX34,NL,EUR,equity,Euroclear Nederland,Harbourline Custody,HBLCGB40XXX,699002515578,2026-02-27,2024-06-17,active,CONFIDENTIAL
+CP-0007,Aldgate Global Markets,broker_dealer,7036003L9QW8PPMEHS16,NL,EUR,equity,Euroclear Nederland,Tidewater Asset Servicing,TDASUS30XXX,258300057578,2022-03-07,2026-08-03,active,CONFIDENTIAL
+CP-0008,Juniper Fund Services,asset_manager,819800XOMIBRM53G6E70,DE,EUR,equity|bond|etf,Clearstream,Albrecht Verwahrbank,ALVBDE50XXX,755073185709,2022-10-10,2026-08-27,active,CONFIDENTIAL
+CP-0009,Bluefin Asset Management,asset_manager,5463004KG96RJE5IEQ27,GB,GBP,equity,CREST,Harbourline Custody,HBLCGB40XXX,295287828416,2025-05-15,2026-03-20,active,CONFIDENTIAL
+CP-0010,Larkspur Investments,asset_manager,002000PQ79GMK2U6PO25,IE,EUR,equity,Euroclear Bank,Kestrel Securities Services,KSTSIE80XXX,690362030933,2026-03-23,2026-07-31,active,CONFIDENTIAL
+CP-0011,Halcyon Asset Management,asset_manager,739300LB32PGJURLI617,SG,SGD,equity,CDP,Tidewater Asset Servicing,TDASUS30XXX,826199376869,2026-01-16,2025-06-29,active,CONFIDENTIAL
+CP-0012,Bluefin Capital,hedge_fund,270200YYL5LAIHC6IT09,FR,EUR,equity|bond|etf,Euroclear France,Banque Lumiere Titres,BLMTFR30XXX,576534625750,2020-12-02,2025-08-29,active,CONFIDENTIAL
+CP-0013,Ashgrove Securities,broker_dealer,220900UGHTHVILLFKY07,LU,EUR,equity,Clearstream Banking SA,Lindqvist Depositary,LNQDLU30XXX,345645525309,2024-04-11,2026-08-17,active,CONFIDENTIAL
+CP-0014,Oakmont Fund Services,asset_manager,949500P8AGEFR7IS9710,DE,EUR,equity|etf,Clearstream,Albrecht Verwahrbank,ALVBDE50XXX,425905065424,2026-01-08,2025-08-28,active,CONFIDENTIAL
+CP-0015,Ironbark Partners,hedge_fund,7750000UOQII64DPNZ62,US,USD,equity|bond|etf,DTC,Meridian Trust Services,MRDTUS60XXX,859125215138,2024-06-29,2026-10-06,active,CONFIDENTIAL
+CP-0016,Granite Global Markets,broker_dealer,599500K7OTKST7X44532,FR,EUR,equity|etf,Euroclear France,Banque Lumiere Titres,BLMTFR30XXX,834439524551,2022-12-28,2026-12-15,active,CONFIDENTIAL
+CP-0017,Ironbark Fund Services,asset_manager,437300RQPC9ZQGA62R21,JP,JPY,equity|bond|etf,JASDEC,Fujisan Trust Bank,FJTBJP30XXX,641764765417,2023-10-12,2026-03-28,active,CONFIDENTIAL
+CP-0018,Redwood Investments,asset_manager,745500RO1T8IY68RAY53,CH,CHF,bond,SIX SIS,Harbourline Custody,HBLCGB40XXX,723396273111,2025-06-15,2026-11-16,active,CONFIDENTIAL
+CP-0019,Falconer Wealth,asset_manager,634600FNTM3E9PX5KG81,FR,EUR,bond,Euroclear France,Banque Lumiere Titres,BLMTFR30XXX,196781355416,2021-11-09,2026-07-03,active,CONFIDENTIAL
+CP-0020,Brightwater Advisors,asset_manager,26420001N7SKX3JULF68,US,USD,equity|etf,DTC,Tidewater Asset Servicing,TDASUS30XXX,444314393616,2021-03-18,2024-10-17,active,CONFIDENTIAL
+CP-0021,Ravenscar Securities,broker_dealer,457700WL4X3CN8HDIN87,LU,EUR,equity|etf,Clearstream Banking SA,Lindqvist Depositary,LNQDLU30XXX,257179766981,2025-05-08,2025-10-09,active,CONFIDENTIAL
+CP-0022,Falconer Advisors,asset_manager,623900A2YL5JXHPS8357,FR,EUR,bond,Euroclear France,Banque Lumiere Titres,BLMTFR30XXX,299165239592,2024-09-13,2024-05-25,active,CONFIDENTIAL
+CP-0023,Sterling Partners,hedge_fund,930500SOVRFZU09DY802,HK,HKD,equity,CCASS,Kowloon Harbour Custody,KHCBHK20XXX,547830748781,2020-05-11,2026-05-16,active,CONFIDENTIAL
+CP-0024,Moorgate Partners,hedge_fund,006700WQZ0S1U5931S46,LU,EUR,equity|bond|etf,Clearstream Banking SA,Lindqvist Depositary,LNQDLU30XXX,183678733325,2023-02-01,2026-10-21,active,CONFIDENTIAL
+CP-0025,Brightwater Securities,broker_dealer,9401008YKUKT18NDKP26,LU,EUR,equity|bond|etf,Clearstream Banking SA,Lindqvist Depositary,LNQDLU30XXX,268982683718,2021-01-05,2026-01-03,active,CONFIDENTIAL
+CP-0026,Highmoor Partners,hedge_fund,9499002ZHUD8YSG9CD04,HK,HKD,equity|etf,CCASS,Kowloon Harbour Custody,KHCBHK20XXX,116200788048,2023-12-31,2026-10-12,active,CONFIDENTIAL
+CP-0027,Sterling Pension Trust,pension_fund,5568001D82ZL2579KA77,LU,EUR,bond,Clearstream Banking SA,Meridian Trust Services,MRDTUS60XXX,604566986282,2023-06-22,2024-02-01,active,CONFIDENTIAL
+CP-0028,Juniper Pension Trust,pension_fund,913800LX8S0BCYTS5C52,IE,EUR,bond,Euroclear Bank,Kestrel Securities Services,KSTSIE80XXX,102247146786,2024-06-19,2026-05-27,active,CONFIDENTIAL
+CP-0029,Stonebridge Wealth,asset_manager,647200PF7BVKMR8DTB94,SG,SGD,equity,CDP,Orchid Custodial Bank,ORCBSG80XXX,775176385520,2025-12-03,2026-05-31,active,CONFIDENTIAL
+CP-0030,Highmoor Fund Services,asset_manager,84710061KFRHCC903R75,US,USD,equity,DTC,Tidewater Asset Servicing,TDASUS30XXX,892038433169,2024-04-29,2025-10-10,active,CONFIDENTIAL
+CP-0031,Cobalt Capital,hedge_fund,213300J46LTKS377IV58,SG,SGD,bond,CDP,Orchid Custodial Bank,ORCBSG80XXX,681081188516,2023-06-22,2026-08-08,active,CONFIDENTIAL
+CP-0032,Evergreen Capital,hedge_fund,0293005Y6W2MATGUE214,FR,EUR,bond,Euroclear France,Banque Lumiere Titres,BLMTFR30XXX,934820381006,2020-03-28,2024-11-21,active,CONFIDENTIAL
+CP-0033,Saffron Fund Services,asset_manager,7448002IXA1YGUWMY057,HK,HKD,bond,CCASS,Kowloon Harbour Custody,KHCBHK20XXX,814002199396,2023-12-19,2025-06-13,active,CONFIDENTIAL
+CP-0034,Marlow Global Markets,broker_dealer,312400VBM3S8HXCAUP81,JP,JPY,equity|etf,JASDEC,Fujisan Trust Bank,FJTBJP30XXX,693479860961,2024-04-12,2026-02-24,active,CONFIDENTIAL
+CP-0035,Halcyon Partners,hedge_fund,014700P8LEOYX5Q2PP92,IN,INR,equity,NSDL,Sahyadri Custody,SHYCIN30XXX,244214480316,2020-09-30,2026-10-19,active,CONFIDENTIAL
+CP-0036,Saffron Global Markets,broker_dealer,7625006KF37IN8RN7K79,HK,HKD,equity|etf,CCASS,Kowloon Harbour Custody,KHCBHK20XXX,610779791905,2022-05-24,2026-06-30,active,CONFIDENTIAL
+CP-0037,Kingfisher Global Markets,broker_dealer,927200OIVE9AVRR4QX18,LU,EUR,equity|bond|etf,Clearstream Banking SA,Harbourline Custody,HBLCGB40XXX,894832523690,2024-04-23,2026-02-08,active,CONFIDENTIAL
+CP-0038,Westerly Securities,broker_dealer,892400J0XXOP7DGDV635,IN,INR,equity,NSDL,Sahyadri Custody,SHYCIN30XXX,267704726033,2024-10-13,2026-01-06,active,CONFIDENTIAL
+CP-0039,Ashgrove Partners,hedge_fund,996500DDIIBKR8G6UE95,SG,SGD,bond,CDP,Orchid Custodial Bank,ORCBSG80XXX,312327691459,2023-11-26,2026-09-09,active,CONFIDENTIAL
+CP-0040,Thornbury Fund Services,asset_manager,48370085V78AHL7Y1365,DE,EUR,equity|etf,Clearstream,Albrecht Verwahrbank,ALVBDE50XXX,878653666247,2020-05-08,2026-12-04,active,CONFIDENTIAL
+CP-0041,Juniper Investments,asset_manager,700100JUENLWD5K8HK17,US,USD,equity|bond|etf,DTC,Meridian Trust Services,MRDTUS60XXX,582246764885,2021-05-10,2026-03-01,active,CONFIDENTIAL
+CP-0042,Larkspur Partners,hedge_fund,6901002QE9KAIDREXO64,FR,EUR,equity,Euroclear France,Banque Lumiere Titres,BLMTFR30XXX,632041415239,2020-07-02,2025-11-05,active,CONFIDENTIAL
+CP-0043,Granite Investments,asset_manager,7457008SJU4JEGN4WH29,LU,EUR,equity|bond|etf,Clearstream Banking SA,Lindqvist Depositary,LNQDLU30XXX,655848564927,2021-08-22,2025-10-31,active,CONFIDENTIAL
+CP-0044,Ravenscar Advisors,asset_manager,491800QWI1LOM6ZVOI32,IN,INR,equity|bond|etf,NSDL,Sahyadri Custody,SHYCIN30XXX,497144674702,2024-10-21,2025-11-09,active,CONFIDENTIAL
+CP-0045,Quayside Pension Trust,pension_fund,082200D1FEL92JFVW684,NL,EUR,equity|etf,Euroclear Nederland,Lindqvist Depositary,LNQDLU30XXX,171719330508,2025-10-31,2026-07-12,active,CONFIDENTIAL
+CP-0046,Granite Asset Management,asset_manager,844800HCY1W6UYJJPZ79,IN,INR,equity|etf,NSDL,Sahyadri Custody,SHYCIN30XXX,736753795375,2025-05-29,2026-02-17,active,CONFIDENTIAL
+CP-0047,Quayside Global Markets,broker_dealer,220500ZEMMNMI0OJ2417,IE,EUR,bond,Euroclear Bank,Kestrel Securities Services,KSTSIE80XXX,854561594414,2020-05-18,2026-05-20,active,CONFIDENTIAL
+CP-0048,Redwood Wealth,asset_manager,276000N2XCRYBG4HB170,US,USD,equity|etf,DTC,Meridian Trust Services,MRDTUS60XXX,313965843949,2021-02-22,2026-10-15,active,CONFIDENTIAL
+CP-0049,Seabright Asset Management,asset_manager,266100SDZOIM635YCW66,HK,HKD,equity,CCASS,Kowloon Harbour Custody,KHCBHK20XXX,608869113425,2021-07-21,2026-06-04,active,CONFIDENTIAL
+CP-0050,Highmoor Global Markets,broker_dealer,9530004N9NEZIDJL2M86,FR,EUR,equity,Euroclear France,Banque Lumiere Titres,BLMTFR30XXX,479003528667,2025-11-23,2026-09-24,active,CONFIDENTIAL
+CP-0051,Fernhill Fund Services,asset_manager,581500XC10UJCNHYOY58,FR,EUR,equity,Euroclear France,Lindqvist Depositary,LNQDLU30XXX,508754253864,2021-09-13,2025-10-18,active,CONFIDENTIAL
+CP-0052,Falconer Global Markets,broker_dealer,581700XBPC66DMZNGM88,NL,EUR,bond,Euroclear Nederland,Tidewater Asset Servicing,TDASUS30XXX,352395788644,2020-09-11,2025-12-26,active,CONFIDENTIAL
+CP-0053,Aldgate Capital,hedge_fund,0057002AJUXAG39PN745,IN,INR,equity,NSDL,Harbourline Custody,HBLCGB40XXX,951162816915,2024-01-31,2025-09-10,active,CONFIDENTIAL
+CP-0054,Oakmont Partners,hedge_fund,225300VGZVZSJA069W94,HK,HKD,equity|etf,CCASS,Kowloon Harbour Custody,KHCBHK20XXX,145612793125,2023-08-30,2026-06-03,active,CONFIDENTIAL
+CP-0055,Cobalt Pension Trust,pension_fund,3440003SN8E5UGP6JG50,US,USD,equity,DTC,Meridian Trust Services,MRDTUS60XXX,411569182214,2024-11-09,2026-12-19,active,CONFIDENTIAL
+CP-0056,Fernhill Wealth,asset_manager,8798007ZT4HX4AXJJ517,GB,GBP,bond,CREST,Harbourline Custody,HBLCGB40XXX,452186827340,2025-08-08,2025-08-07,active,CONFIDENTIAL
+CP-0057,Falconer Capital,hedge_fund,512100TQUKQU32Q5JA19,DE,EUR,equity,Clearstream,Meridian Trust Services,MRDTUS60XXX,169308772860,2023-06-06,2026-03-22,active,CONFIDENTIAL
+CP-0058,Ravenscar Asset Management,asset_manager,848600X016DBA2T3RX25,GB,GBP,bond,CREST,Harbourline Custody,HBLCGB40XXX,817832215983,2022-12-19,2025-11-23,active,CONFIDENTIAL
+CP-0059,Aldgate Wealth,asset_manager,095000QFE61PO5Y5V449,SG,SGD,equity|etf,CDP,Orchid Custodial Bank,ORCBSG80XXX,559649916881,2020-03-27,2026-11-28,active,CONFIDENTIAL
+CP-0060,Stonebridge Partners,hedge_fund,213200BMWULRSBSU2757,SG,SGD,equity,CDP,Orchid Custodial Bank,ORCBSG80XXX,421945990982,2025-05-19,2024-03-09,active,CONFIDENTIAL
+CP-0061,Fernhill Asset Management,asset_manager,631600UI2NM9MD3LWM38,FR,EUR,equity,Euroclear France,Tidewater Asset Servicing,TDASUS30XXX,661132304008,2020-10-05,2025-09-06,active,CONFIDENTIAL
+CP-0062,Thornbury Asset Management,asset_manager,7621008OOOQVO6JEHP34,HK,HKD,bond,CCASS,Kowloon Harbour Custody,KHCBHK20XXX,140742987315,2023-01-19,2026-04-14,active,CONFIDENTIAL
+CP-0063,Marlow Asset Management,asset_manager,989700DT2RMS7J60WX05,US,USD,bond,DTC,Meridian Trust Services,MRDTUS60XXX,920773931104,2024-01-09,2026-10-02,active,CONFIDENTIAL
+CP-0064,Ashgrove Capital,hedge_fund,782100CXNUBVROKDNC07,NL,EUR,equity|etf,Euroclear Nederland,Meridian Trust Services,MRDTUS60XXX,499924422235,2024-11-20,2025-08-29,active,CONFIDENTIAL
+CP-0065,Stonebridge Pension Trust,pension_fund,694600FKJT45PIP94G71,LU,EUR,equity|bond|etf,Clearstream Banking SA,Lindqvist Depositary,LNQDLU30XXX,179026289844,2023-09-12,2024-10-12,active,CONFIDENTIAL
+CP-0066,Oakmont Pension Trust,pension_fund,584100JNV4OBS6119427,FR,EUR,equity|bond|etf,Euroclear France,Meridian Trust Services,MRDTUS60XXX,420577140889,2021-06-30,2026-11-13,active,CONFIDENTIAL
+CP-0067,Brightwater Pension Trust,pension_fund,7670003N9VOJANE7E294,JP,JPY,equity,JASDEC,Fujisan Trust Bank,FJTBJP30XXX,570883317147,2022-03-23,2024-01-15,active,CONFIDENTIAL
+CP-0068,Oakmont Asset Management,asset_manager,151800UHELFDRAS4ZV59,NL,EUR,equity,Euroclear Nederland,Tidewater Asset Servicing,TDASUS30XXX,296309050794,2023-11-06,2026-05-04,active,CONFIDENTIAL
+CP-0069,Sterling Advisors,asset_manager,389600QCUNGFT5JAIL54,FR,EUR,equity|bond|etf,Euroclear France,Banque Lumiere Titres,BLMTFR30XXX,199797890790,2022-05-01,2026-08-29,active,CONFIDENTIAL
+CP-0070,Falconer Asset Management,asset_manager,210500XDIIUF50NH6C53,LU,EUR,bond,Clearstream Banking SA,Lindqvist Depositary,LNQDLU30XXX,154250600898,2021-08-17,2026-02-08,active,CONFIDENTIAL
+CP-0071,Redwood Securities,broker_dealer,5484006GPTXMD5XCUC79,FR,EUR,equity|etf,Euroclear France,Tidewater Asset Servicing,TDASUS30XXX,935677056699,2020-03-20,2026-03-17,active,CONFIDENTIAL
+CP-0072,Fernhill Partners,hedge_fund,252600W39Y22ZZVDF444,GB,GBP,equity,CREST,Lindqvist Depositary,LNQDLU30XXX,672314004472,2025-08-16,2026-12-02,active,CONFIDENTIAL
+CP-0073,Ashgrove Wealth,asset_manager,968900Z1MF7ZR6W1AP74,JP,JPY,equity|etf,JASDEC,Fujisan Trust Bank,FJTBJP30XXX,178780694183,2025-08-02,2026-06-04,active,CONFIDENTIAL
+CP-0074,Brightwater Partners,hedge_fund,238000ZE3A95SAM8WN02,JP,JPY,equity,JASDEC,Fujisan Trust Bank,FJTBJP30XXX,999690039307,2020-08-09,2025-05-11,active,CONFIDENTIAL
+CP-0075,Ashgrove Fund Services,asset_manager,9298000NBIL9S0FI4U35,NL,EUR,equity|bond|etf,Euroclear Nederland,Lindqvist Depositary,LNQDLU30XXX,512650775028,2021-12-12,2026-12-14,active,CONFIDENTIAL
+CP-0076,Westerly Fund Services,asset_manager,333300IYPZT8BGQ84M68,DE,EUR,equity,Clearstream,Albrecht Verwahrbank,ALVBDE50XXX,501757449597,2025-01-30,2026-03-29,active,CONFIDENTIAL
+CP-0077,Stonebridge Global Markets,broker_dealer,403000SZ4LU9BKBJB316,JP,JPY,equity|etf,JASDEC,Fujisan Trust Bank,FJTBJP30XXX,764533857488,2026-05-26,2026-02-16,active,CONFIDENTIAL
+CP-0078,Bluefin Pension Trust,pension_fund,564200DOL8GKSPMKG642,IN,INR,bond,NSDL,Sahyadri Custody,SHYCIN30XXX,438271569076,2026-03-05,2026-11-05,active,CONFIDENTIAL
+CP-0079,Copperleaf Investments,asset_manager,0409000CDPXILF6USP73,FR,EUR,bond,Euroclear France,Banque Lumiere Titres,BLMTFR30XXX,686209400115,2023-11-05,2026-12-12,active,CONFIDENTIAL
+CP-0080,Ravenscar Pension Trust,pension_fund,342300CH3KHMFH7PHB07,JP,JPY,equity,JASDEC,Fujisan Trust Bank,FJTBJP30XXX,520861800574,2023-08-06,2026-05-17,active,CONFIDENTIAL
+CP-0081,Kingfisher Wealth,asset_manager,890900NZW58FWWV7YD33,CH,CHF,equity|bond|etf,SIX SIS,Alpenrose Depotbank,ALPDCH20XXX,885729436666,2024-10-27,2025-09-04,active,CONFIDENTIAL
+CP-0082,Sterling Securities,broker_dealer,9349008UU7AHB0VFRE18,CH,CHF,equity,SIX SIS,Alpenrose Depotbank,ALPDCH20XXX,888170146224,2022-05-11,2026-07-06,active,CONFIDENTIAL
+CP-0083,Silverline Pension Trust,pension_fund,407100EBT2VNK7BEWF65,HK,HKD,equity|etf,CCASS,Kowloon Harbour Custody,KHCBHK20XXX,810985363485,2023-08-12,2026-02-24,active,CONFIDENTIAL
+CP-0084,Northwind Capital,hedge_fund,427600QTO8GVNW24G308,SG,SGD,equity,CDP,Orchid Custodial Bank,ORCBSG80XXX,354966083612,2021-01-08,2025-11-26,active,CONFIDENTIAL
+CP-0085,Cobalt Global Markets,broker_dealer,302700RU9R55VTK41A55,CH,CHF,equity|bond|etf,SIX SIS,Alpenrose Depotbank,ALPDCH20XXX,884211183537,2021-09-16,2025-07-01,active,CONFIDENTIAL
+CP-0086,Evergreen Partners,hedge_fund,825000QEPZQB4PJVTL27,GB,GBP,equity|bond|etf,CREST,Harbourline Custody,HBLCGB40XXX,811359053735,2021-07-15,2025-06-22,active,CONFIDENTIAL
+CP-0087,Larkspur Advisors,asset_manager,040700MU5Q2SPV0EDQ73,GB,GBP,bond,CREST,Tidewater Asset Servicing,TDASUS30XXX,485371150182,2025-10-16,2026-08-26,active,CONFIDENTIAL
+CP-0088,Redwood Global Markets,broker_dealer,22650012XXJF3OBLQG35,DE,EUR,equity|bond|etf,Clearstream,Albrecht Verwahrbank,ALVBDE50XXX,475020895252,2023-10-20,2026-06-22,active,CONFIDENTIAL
+CP-0089,Silverline Global Markets,broker_dealer,593200ZMPATBS7UVWM52,DE,EUR,equity|bond|etf,Clearstream,Albrecht Verwahrbank,ALVBDE50XXX,585682088622,2022-08-26,2024-06-11,active,CONFIDENTIAL
+CP-0090,Silverline Partners,hedge_fund,587400OPKEYVQGHC2F80,IN,INR,equity|etf,NSDL,Harbourline Custody,HBLCGB40XXX,461869846801,2021-12-13,2025-09-23,active,CONFIDENTIAL
+CP-0091,Northwind Securities,broker_dealer,757000LNYLRJ8SRK8Q35,US,USD,bond,DTC,Tidewater Asset Servicing,TDASUS30XXX,291704347876,2022-03-08,2025-10-12,active,CONFIDENTIAL
+CP-0092,Aldgate Fund Services,asset_manager,173000T4LZBNM5N6CU35,DE,EUR,equity|bond|etf,Clearstream,Albrecht Verwahrbank,ALVBDE50XXX,209055711954,2025-09-18,2026-08-05,active,CONFIDENTIAL
+CP-0093,Kingfisher Asset Management,asset_manager,815500PQC8L48UNYC294,LU,EUR,equity,Clearstream Banking SA,Lindqvist Depositary,LNQDLU30XXX,407077884538,2025-03-26,2025-11-11,active,CONFIDENTIAL
+CP-0094,Kingfisher Pension Trust,pension_fund,4391007WNJHK4HKXT856,HK,HKD,equity,CCASS,Kowloon Harbour Custody,KHCBHK20XXX,491608597986,2020-06-05,2026-10-19,active,CONFIDENTIAL
+CP-0095,Halcyon Advisors,asset_manager,952900M5HO3T17EG1B14,IN,INR,bond,NSDL,Sahyadri Custody,SHYCIN30XXX,340312543229,2022-05-11,2026-10-06,active,CONFIDENTIAL
+CP-0096,Marlow Investments,asset_manager,5659005PXU80610QGJ07,DE,EUR,equity|etf,Clearstream,Albrecht Verwahrbank,ALVBDE50XXX,384080926638,2023-10-21,2026-03-05,active,CONFIDENTIAL
+CP-0097,Quayside Asset Management,asset_manager,686700874PFENDGZTW50,CH,CHF,equity,SIX SIS,Harbourline Custody,HBLCGB40XXX,991444498389,2026-04-30,2026-11-12,active,CONFIDENTIAL
+CP-0098,Stonebridge Advisors,asset_manager,79740067CV262AXP1K97,JP,JPY,equity,JASDEC,Fujisan Trust Bank,FJTBJP30XXX,792505851666,2025-07-19,2026-01-01,active,CONFIDENTIAL
+CP-0099,Seabright Partners,hedge_fund,359600U0XKBRUAHP7R09,FR,EUR,equity,Euroclear France,Meridian Trust Services,MRDTUS60XXX,595260207059,2020-06-07,2026-03-20,active,CONFIDENTIAL
+CP-0100,Thornbury Partners,hedge_fund,284200J395E4U2ZYZV72,HK,HKD,equity|bond|etf,CCASS,Kowloon Harbour Custody,KHCBHK20XXX,865322777464,2021-10-13,2026-10-22,active,CONFIDENTIAL
+CP-0101,Sterling Asset Management,asset_manager,8267006NAKTSRLTOQ705,LU,EUR,equity|etf,Clearstream Banking SA,Lindqvist Depositary,LNQDLU30XXX,614627227367,2025-01-11,2025-08-27,active,CONFIDENTIAL
+CP-0102,Larkspur Fund Services,asset_manager,304500N5JQ2P065N5136,IN,INR,bond,NSDL,Sahyadri Custody,SHYCIN30XXX,948518312310,2023-05-17,2025-11-17,active,CONFIDENTIAL
+CP-0103,Highmoor Capital,hedge_fund,988900Y9HMNEZGLOCL59,NL,EUR,bond,Euroclear Nederland,Lindqvist Depositary,LNQDLU30XXX,947455877555,2020-05-20,2026-02-02,active,CONFIDENTIAL
+CP-0104,Seabright Wealth,asset_manager,990000HAFDHVTH2Y8S27,IN,INR,equity,NSDL,Lindqvist Depositary,LNQDLU30XXX,665944422086,2026-04-21,2025-06-12,active,CONFIDENTIAL
+CP-0105,Ironbark Global Markets,broker_dealer,733500JAZ3QD6CUPM077,NL,EUR,bond,Euroclear Nederland,Meridian Trust Services,MRDTUS60XXX,281992109959,2023-05-22,2026-05-04,active,CONFIDENTIAL
+CP-0106,Larkspur Asset Management,asset_manager,029700SAV1MMZJ8TZZ35,FR,EUR,equity|bond|etf,Euroclear France,Lindqvist Depositary,LNQDLU30XXX,669904972205,2023-06-24,2026-04-06,active,CONFIDENTIAL
+CP-0107,Aldgate Investments,asset_manager,284200X0SS1LI4BXWK22,LU,EUR,equity|etf,Clearstream Banking SA,Lindqvist Depositary,LNQDLU30XXX,918760853882,2025-11-13,2025-08-12,active,CONFIDENTIAL
+CP-0108,Stonebridge Capital,hedge_fund,34410079AVOO8SXNUC66,DE,EUR,bond,Clearstream,Harbourline Custody,HBLCGB40XXX,502701702244,2025-08-09,2025-09-18,active,CONFIDENTIAL
+CP-0109,Ironbark Capital,hedge_fund,8815002K8OGKPG1L6G67,FR,EUR,equity,Euroclear France,Banque Lumiere Titres,BLMTFR30XXX,102969113127,2020-08-26,2026-04-19,active,CONFIDENTIAL
+CP-0110,Highmoor Securities,broker_dealer,7615001WWFZ8DJKPQA17,FR,EUR,bond,Euroclear France,Banque Lumiere Titres,BLMTFR30XXX,151757271029,2022-10-11,2026-03-21,active,CONFIDENTIAL
+CP-0111,Sterling Global Markets,broker_dealer,365000IUDGB0GO9GRR57,CH,CHF,equity,SIX SIS,Alpenrose Depotbank,ALPDCH20XXX,178251081869,2025-12-26,2025-08-10,active,CONFIDENTIAL
+CP-0112,Thornbury Pension Trust,pension_fund,057000AYKSUN3N5WZR78,LU,EUR,equity,Clearstream Banking SA,Lindqvist Depositary,LNQDLU30XXX,434500789035,2025-04-30,2025-11-20,active,CONFIDENTIAL
+CP-0113,Larkspur Capital,hedge_fund,21380009H5W81MELFR15,CH,CHF,equity|etf,SIX SIS,Alpenrose Depotbank,ALPDCH20XXX,177612186980,2022-08-08,2025-07-21,active,CONFIDENTIAL
+CP-0114,Halcyon Fund Services,asset_manager,52970039S1872VC1H225,NL,EUR,bond,Euroclear Nederland,Meridian Trust Services,MRDTUS60XXX,662263665204,2021-11-17,2026-03-03,active,CONFIDENTIAL
+CP-0115,Larkspur Pension Trust,pension_fund,694400VNW1PX3IRFGF71,US,USD,equity,DTC,Meridian Trust Services,MRDTUS60XXX,886082549525,2026-01-08,2026-01-18,active,CONFIDENTIAL
+CP-0116,Oakmont Advisors,asset_manager,726400T2SJEEXJBJQY25,NL,EUR,equity|etf,Euroclear Nederland,Lindqvist Depositary,LNQDLU30XXX,129057309049,2025-02-08,2025-05-26,active,CONFIDENTIAL
+CP-0117,Westerly Asset Management,asset_manager,625800EY3QW44Q1C3Z52,SG,SGD,bond,CDP,Orchid Custodial Bank,ORCBSG80XXX,537927822068,2023-03-22,2026-06-04,active,CONFIDENTIAL
+CP-0118,Saffron Investments,asset_manager,043100701ERK8BDZ8392,DE,EUR,equity,Clearstream,Meridian Trust Services,MRDTUS60XXX,157123883344,2023-08-31,2026-04-04,active,CONFIDENTIAL
+CP-0119,Fernhill Global Markets,broker_dealer,727600IQ33YREPGWGL46,LU,EUR,bond,Clearstream Banking SA,Lindqvist Depositary,LNQDLU30XXX,850024954109,2022-05-02,2026-04-17,active,CONFIDENTIAL
+CP-0120,Marlow Securities,broker_dealer,080500BH9XOKWBJZX612,DE,EUR,bond,Clearstream,Meridian Trust Services,MRDTUS60XXX,949011338606,2021-10-05,2026-04-27,active,CONFIDENTIAL
+CP-0121,Aldgate Advisors,asset_manager,085800W9P7XM2ZMNCG88,HK,HKD,equity|bond|etf,CCASS,Kowloon Harbour Custody,KHCBHK20XXX,248582312694,2022-12-26,2026-06-16,active,CONFIDENTIAL
+CP-0122,Kingfisher Capital,hedge_fund,8805007R610H9X2MQA26,US,USD,bond,DTC,Meridian Trust Services,MRDTUS60XXX,512576311100,2022-07-20,2025-11-21,active,CONFIDENTIAL
+CP-0123,Oakmont Investments,asset_manager,471100X6DJFP9ZB9SJ67,IN,INR,equity|etf,NSDL,Sahyadri Custody,SHYCIN30XXX,356657555738,2026-03-17,2026-04-29,active,CONFIDENTIAL
+CP-0124,Copperleaf Asset Management,asset_manager,9034009I8IP64C1OVX92,IE,EUR,equity|bond|etf,Euroclear Bank,Kestrel Securities Services,KSTSIE80XXX,251491932111,2021-08-14,2025-08-20,active,CONFIDENTIAL
+CP-0125,Westerly Investments,asset_manager,211300W530MF0APBAL43,DE,EUR,equity,Clearstream,Albrecht Verwahrbank,ALVBDE50XXX,643054339803,2025-12-19,2026-08-29,active,CONFIDENTIAL
+CP-0126,Moorgate Asset Management,asset_manager,562700CXYHH5GU9PKD55,IE,EUR,equity,Euroclear Bank,Kestrel Securities Services,KSTSIE80XXX,173677666755,2021-12-13,2026-09-30,active,CONFIDENTIAL
+CP-0127,Copperleaf Fund Services,asset_manager,8575003QNM83FU36SQ80,DE,EUR,bond,Clearstream,Harbourline Custody,HBLCGB40XXX,342742265066,2020-04-06,2026-08-15,active,CONFIDENTIAL
+CP-0128,Bluefin Partners,hedge_fund,588000U8TP9DJ58SIP77,SG,SGD,bond,CDP,Orchid Custodial Bank,ORCBSG80XXX,632738699853,2022-11-24,2026-08-24,active,CONFIDENTIAL
+CP-0129,Fernhill Pension Trust,pension_fund,03360042MC96B0UA6E43,IE,EUR,bond,Euroclear Bank,Kestrel Securities Services,KSTSIE80XXX,956914990191,2023-10-05,2025-05-11,active,CONFIDENTIAL
+CP-0130,Marlow Fund Services,asset_manager,577200QVBEQYYQCCC607,SG,SGD,bond,CDP,Harbourline Custody,HBLCGB40XXX,929646701481,2021-09-07,2025-09-15,active,CONFIDENTIAL
+CP-0131,Stonebridge Investments,asset_manager,129700SPA667UMMOYT50,CH,CHF,bond,SIX SIS,Harbourline Custody,HBLCGB40XXX,564349006029,2024-01-21,2026-06-28,active,CONFIDENTIAL
+CP-0132,Evergreen Securities,broker_dealer,74050068RHWQ6YVBE751,HK,HKD,bond,CCASS,Tidewater Asset Servicing,TDASUS30XXX,718880519807,2023-10-27,2026-05-04,active,CONFIDENTIAL
+CP-0133,Fernhill Investments,asset_manager,1709003WCKRJ5YED4586,JP,JPY,bond,JASDEC,Fujisan Trust Bank,FJTBJP30XXX,804035079363,2025-03-16,2025-07-17,active,CONFIDENTIAL
+CP-0134,Moorgate Advisors,asset_manager,79340007Z9YT04EXTW74,US,USD,equity,DTC,Meridian Trust Services,MRDTUS60XXX,327970180028,2024-09-25,2026-04-19,active,CONFIDENTIAL
+CP-0135,Falconer Securities,broker_dealer,0568007JLIM9Y2X1K140,IE,EUR,equity|bond|etf,Euroclear Bank,Kestrel Securities Services,KSTSIE80XXX,546561674229,2021-03-05,2026-03-21,active,CONFIDENTIAL
+CP-0136,Falconer Fund Services,asset_manager,745700IDP1OQ0QU8R047,DE,EUR,bond,Clearstream,Harbourline Custody,HBLCGB40XXX,266595685086,2020-08-10,2025-09-29,active,CONFIDENTIAL
+CP-0137,Moorgate Wealth,asset_manager,497000UIC1E8Z83CN304,GB,GBP,bond,CREST,Meridian Trust Services,MRDTUS60XXX,759220187768,2024-05-28,2026-07-21,active,CONFIDENTIAL
+CP-0138,Juniper Asset Management,asset_manager,6261007JO43KBTFH0F83,GB,GBP,equity|etf,CREST,Harbourline Custody,HBLCGB40XXX,391937520184,2023-12-25,2026-03-18,active,CONFIDENTIAL
+CP-0139,Moorgate Global Markets,broker_dealer,463800G6GZ0NPUONZV69,IE,EUR,bond,Euroclear Bank,Kestrel Securities Services,KSTSIE80XXX,634567263935,2024-09-18,2026-10-26,active,CONFIDENTIAL
+CP-0140,Bluefin Fund Services,asset_manager,802600SLGPBJHT7ND472,IE,EUR,equity,Euroclear Bank,Tidewater Asset Servicing,TDASUS30XXX,473943256319,2024-10-17,2026-01-12,active,CONFIDENTIAL
+CP-0141,Cobalt Securities,broker_dealer,8254006M0NO0UR2SC366,JP,JPY,bond,JASDEC,Fujisan Trust Bank,FJTBJP30XXX,247441927073,2022-01-05,2026-09-19,active,CONFIDENTIAL
+CP-0142,Redwood Partners,hedge_fund,2866003ALGOGBJAOGA07,US,USD,equity|bond|etf,DTC,Meridian Trust Services,MRDTUS60XXX,763693318463,2024-02-10,2024-03-11,active,CONFIDENTIAL
+CP-0143,Kingfisher Advisors,asset_manager,302900QLK512QSMIX961,US,USD,equity|bond|etf,DTC,Meridian Trust Services,MRDTUS60XXX,181831932238,2020-04-06,2024-08-06,active,CONFIDENTIAL
+CP-0144,Silverline Capital,hedge_fund,907000G1E5KQ9FT0Q011,JP,JPY,equity|bond|etf,JASDEC,Fujisan Trust Bank,FJTBJP30XXX,729845285719,2023-03-24,2026-10-04,active,CONFIDENTIAL
+CP-0145,Cobalt Asset Management,asset_manager,714100BF5KX3GUCFV637,IE,EUR,bond,Euroclear Bank,Kestrel Securities Services,KSTSIE80XXX,996499102045,2025-03-11,2025-10-24,active,CONFIDENTIAL
+CP-0146,Sterling Investments,asset_manager,619800ROY3DYSE5ZA848,GB,GBP,equity|etf,CREST,Harbourline Custody,HBLCGB40XXX,710036143429,2023-06-30,2025-08-14,active,CONFIDENTIAL
+CP-0147,Moorgate Fund Services,asset_manager,93730085RK8SUQP0EG23,US,USD,equity,DTC,Meridian Trust Services,MRDTUS60XXX,768129572482,2022-07-17,2025-11-07,active,CONFIDENTIAL
+CP-0148,Kingfisher Fund Services,asset_manager,853600A8TE0OVH0ET974,GB,GBP,equity|etf,CREST,Harbourline Custody,HBLCGB40XXX,882647153483,2025-12-19,2026-06-23,active,CONFIDENTIAL
+CP-0149,Northwind Pension Trust,pension_fund,681100U40B7RY40UWS34,JP,JPY,equity|bond|etf,JASDEC,Fujisan Trust Bank,FJTBJP30XXX,740396700894,2021-01-27,2025-11-09,active,CONFIDENTIAL
+CP-0150,Ashgrove Pension Trust,pension_fund,546900ZD3GUP23QAXE37,IE,EUR,equity|etf,Euroclear Bank,Kestrel Securities Services,KSTSIE80XXX,841768741921,2022-12-25,2026-05-23,active,CONFIDENTIAL
